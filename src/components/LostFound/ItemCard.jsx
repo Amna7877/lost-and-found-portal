@@ -1,6 +1,13 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { FaMapMarkerAlt, FaUser, FaClock, FaEye } from 'react-icons/fa';
+import { 
+  FaMapMarkerAlt, 
+  FaUser, 
+  FaClock, 
+  FaEye, 
+  FaBox,          // 👈 YEH ADD KAREN
+  FaSearch        // 👈 YEH ADD KAREN
+} from 'react-icons/fa';
 
 const ItemCard = ({ item, isDark }) => {
   const getStatusColor = (status) => {

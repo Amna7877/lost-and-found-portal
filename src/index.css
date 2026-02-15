@@ -317,3 +317,12 @@ body {
     padding: 60px 0;
   }
 }
+
+.btn-outline-blue {
+  border: 1px solid var(--blue);
+  color: var(--blue);
+}
+.btn-outline-blue:hover {
+  background-color: var(--blue);
+  color: white;
+}

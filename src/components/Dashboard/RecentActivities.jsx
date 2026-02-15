@@ -1,5 +1,4 @@
-import React from 'react';
-import { FaBox, FaExclamationTriangle, FaHandsHelping, FaSearch, FaClock, FaCheckCircle, FaSpinner } from 'react-icons/fa';
+import { FaBox, FaExclamationTriangle, FaHandsHelping, FaSearch, FaClock, FaCheckCircle, FaSpinner, FaArrowRight } from 'react-icons/fa';
 
 const RecentActivities = ({ activities, isDark }) => {
   const getActivityIcon = (type) => {

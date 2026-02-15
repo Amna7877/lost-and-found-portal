@@ -1,6 +1,15 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { FaSearch, FaPlus, FaFilter, FaBox, FaMapMarkerAlt, FaUser, FaClock } from 'react-icons/fa';
+import { 
+  FaSearch, 
+  FaPlus, 
+  FaFilter, 
+  FaBox, 
+  FaMapMarkerAlt, 
+  FaUser, 
+  FaClock, 
+  FaCheckCircle   // 👈 YEH IMPORT ADD KAREN
+} from 'react-icons/fa';
 import ItemCard from '../components/LostFound/ItemCard';
 
 const LostFound = ({ isDark }) => {
