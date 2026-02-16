@@ -1,4 +1,3 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { FaCalendar, FaClock, FaMapMarkerAlt, FaUsers, FaHandsHelping, FaCheckCircle, FaSpinner } from 'react-icons/fa';
 
@@ -29,7 +28,7 @@ const VolunteerCard = ({ event, isDark }) => {
         {/* Header */}
         <div className="d-flex justify-content-between align-items-start mb-3">
           <div className="feature-icon bg-green bg-opacity-10">
-            <FaHandsHelping className="green" />
+            <FaHandsHelping className="text-white" />
           </div>
           <span className={`badge ${getStatusBadge(event.status)} d-flex align-items-center`}>
             {getStatusIcon(event.status)}

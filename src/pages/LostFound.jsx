@@ -8,7 +8,7 @@ import {
   FaMapMarkerAlt, 
   FaUser, 
   FaClock, 
-  FaCheckCircle   // 👈 YEH IMPORT ADD KAREN
+  FaCheckCircle   
 } from 'react-icons/fa';
 import ItemCard from '../components/LostFound/ItemCard';
 
@@ -33,7 +33,6 @@ const LostFound = ({ isDark }) => {
 
   return (
     <div className="container py-4 py-lg-5">
-      {/* Header */}
       <div className="row mb-4">
         <div className="col-12">
           <h1 className="display-6 fw-bold">
@@ -43,7 +42,6 @@ const LostFound = ({ isDark }) => {
         </div>
       </div>
 
-      {/* Search and Actions */}
       <div className="row mb-4 g-3">
         <div className="col-md-6">
           <div className="input-group">
@@ -89,7 +87,7 @@ const LostFound = ({ isDark }) => {
             <div className="card-body p-3">
               <div className="d-flex align-items-center">
                 <div className="feature-icon bg-green bg-opacity-10 me-3">
-                  <FaBox className="green" />
+                  <FaBox className="text-white" />
                 </div>
                 <div>
                   <h6 className="fw-bold mb-0">{items.filter(i => i.category === 'lost').length}</h6>
@@ -104,7 +102,7 @@ const LostFound = ({ isDark }) => {
             <div className="card-body p-3">
               <div className="d-flex align-items-center">
                 <div className="feature-icon bg-blue bg-opacity-10 me-3">
-                  <FaSearch className="blue" />
+                  <FaSearch className="text-white" />
                 </div>
                 <div>
                   <h6 className="fw-bold mb-0">{items.filter(i => i.category === 'found').length}</h6>
@@ -146,7 +144,6 @@ const LostFound = ({ isDark }) => {
         </div>
       </div>
 
-      {/* Items Grid */}
       <div className="row g-4">
         {filteredItems.length > 0 ? (
           filteredItems.map(item => (

@@ -19,7 +19,6 @@ const Dashboard = ({ isDark }) => {
     resolvedComplaints: 0
   });
 
-  // Sample data - actual data Supabase se ayega
   useEffect(() => {
     // Simulate loading data
     // eslint-disable-next-line react-hooks/set-state-in-effect
@@ -122,11 +121,10 @@ const Dashboard = ({ isDark }) => {
         </div>
       </div>
 
-      {/* Stats Cards */}
       <div className="row g-4 mb-5">
         <div className="col-sm-6 col-lg-3">
           <StatsCard
-            icon={<FaBox size={24} />}
+            icon={<FaBox size={24} color={isDark ? "white" : "white"} />}
             title="Lost Items"
             value={stats.lostItems}
             subtitle={`${stats.pendingItems} pending`}
@@ -136,7 +134,7 @@ const Dashboard = ({ isDark }) => {
         </div>
         <div className="col-sm-6 col-lg-3">
           <StatsCard
-            icon={<FaSearch size={24} />}
+            icon={<FaSearch size={24} color={isDark ? "white" : "white"} />}
             title="Found Items"
             value={stats.foundItems}
             subtitle="3 new matches"
@@ -146,7 +144,7 @@ const Dashboard = ({ isDark }) => {
         </div>
         <div className="col-sm-6 col-lg-3">
           <StatsCard
-            icon={<FaExclamationTriangle size={24} />}
+            icon={<FaExclamationTriangle size={24} color={isDark ? "white" : "white"}/>}
             title="Complaints"
             value={stats.complaints}
             subtitle={`${stats.resolvedComplaints} resolved`}
@@ -156,7 +154,7 @@ const Dashboard = ({ isDark }) => {
         </div>
         <div className="col-sm-6 col-lg-3">
           <StatsCard
-            icon={<FaHandsHelping size={24} />}
+            icon={<FaHandsHelping size={24} color={isDark ? "white" : "white"} />}
             title="Volunteer Hours"
             value={stats.volunteerHours}
             subtitle="This month"
@@ -347,7 +345,6 @@ const Dashboard = ({ isDark }) => {
             </div>
           )}
 
-          {/* My Volunteering Tab */}
           {activeTab === 'volunteer' && (
             <div className={`card border-0 shadow-sm ${isDark ? 'bg-dark-card' : ''}`}>
               <div className="card-body p-4">

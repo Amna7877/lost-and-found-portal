@@ -82,7 +82,7 @@ const PostItem = ({ isDark }) => {
               {/* Header */}
               <div className="text-center mb-4">
                 <div className="feature-icon bg-green bg-opacity-10 mx-auto mb-3" style={{ width: '70px', height: '70px' }}>
-                  <FaBox size={30} className="green" />
+                  <FaBox size={30} className="text-white" />
                 </div>
                 <h3 className="fw-bold">Post {formData.category === 'lost' ? 'Lost' : 'Found'} Item</h3>
                 <p className="text-secondary">Help others by posting item details</p>
